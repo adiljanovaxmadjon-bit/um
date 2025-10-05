@@ -1,0 +1,81 @@
+.about {
+    background-color: var(--bexrizziTanasiniRangi);
+}
+
+.about-wrapper {
+    padding-top: 100px;
+    padding-bottom: 100px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.about-title {
+    padding: 0;
+}
+
+.about-right {
+
+    display: flex;
+    align-items: center;
+    flex-direction: column-reverse;
+}
+
+.about-rotate {
+    position: relative;
+    top: 100px;
+}
+
+.ona{
+    padding: 190px;
+    padding-bottom: 100px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+    .aka{
+    font-family: Roboto;
+    font-weight: 400;
+    font-style: Regular;
+    font-size: 18px;
+    line-height: 30px;
+    letter-spacing: 0px;
+
+}
+.ota{
+    width: 1445px;
+    display: flex;
+    align-items: center;
+}
+
+.wrapper{
+
+    padding: 50px;
+    font-family: Roboto;
+    align-items: center;
+font-weight: 400;
+font-style: Regular;
+font-size: 18px;
+line-height: 30px;
+letter-spacing: 0px;
+}
+
+.ota-ona{
+    display: flex;
+
+}
+
+.umid{
+    background-color: var(--alishnirangi);
+}
+
+.color{
+    color: white;
+}
+
+.class{
+     display: flex;
+    align-items: center;
+    flex-direction: column;
+}
